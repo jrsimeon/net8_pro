@@ -1,0 +1,26 @@
+@page
+@model AccountingApp.Pages.Customers.IndexModel
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<h2>Customers</h2>
+
+<table border="1" class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    @foreach (var c in Model.Customers)
+    {
+        <tr>
+            <td>@c.Id</td>
+            <td>@c.Name</td>
+        </tr>
+    }
+    </tbody>
+</table>

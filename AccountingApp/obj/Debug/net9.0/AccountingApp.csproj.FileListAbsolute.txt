@@ -1,0 +1,14 @@
+D:\MyProLearn\net8_pro\AccountingApp\bin\Debug\net9.0\AccountingApp.exe
+D:\MyProLearn\net8_pro\AccountingApp\bin\Debug\net9.0\AccountingApp.deps.json
+D:\MyProLearn\net8_pro\AccountingApp\bin\Debug\net9.0\AccountingApp.runtimeconfig.json
+D:\MyProLearn\net8_pro\AccountingApp\bin\Debug\net9.0\AccountingApp.dll
+D:\MyProLearn\net8_pro\AccountingApp\bin\Debug\net9.0\AccountingApp.pdb
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.AssemblyInfoInputs.cache
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.AssemblyInfo.cs
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.csproj.CoreCompileInputs.cache
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.dll
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\refint\AccountingApp.dll
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.pdb
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\AccountingApp.genruntimeconfig.cache
+D:\MyProLearn\net8_pro\AccountingApp\obj\Debug\net9.0\ref\AccountingApp.dll

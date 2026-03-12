@@ -1,0 +1,14 @@
+D:\MyProLearn\net8_pro\HelloDotNet\bin\Debug\net9.0\HelloDotNet.exe
+D:\MyProLearn\net8_pro\HelloDotNet\bin\Debug\net9.0\HelloDotNet.deps.json
+D:\MyProLearn\net8_pro\HelloDotNet\bin\Debug\net9.0\HelloDotNet.runtimeconfig.json
+D:\MyProLearn\net8_pro\HelloDotNet\bin\Debug\net9.0\HelloDotNet.dll
+D:\MyProLearn\net8_pro\HelloDotNet\bin\Debug\net9.0\HelloDotNet.pdb
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.AssemblyInfoInputs.cache
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.AssemblyInfo.cs
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.csproj.CoreCompileInputs.cache
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.dll
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\refint\HelloDotNet.dll
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.pdb
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\HelloDotNet.genruntimeconfig.cache
+D:\MyProLearn\net8_pro\HelloDotNet\obj\Debug\net9.0\ref\HelloDotNet.dll
